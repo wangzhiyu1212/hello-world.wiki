@@ -1,4 +1,3 @@
 Welcome to the hello-world wiki!
 
-spring boot + mybatis + redis
-Kafka
+spring boot(2.1.5) + mybatis + redis + Kafka + ElasticSearch
